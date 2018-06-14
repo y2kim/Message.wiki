@@ -14,9 +14,8 @@ MESSAGEDTO.java
 db 관련   
 create table message (
 seq num primary key,
-title  varchar(30) not null,
-content varchar(500) not null,
-wrtier varchar(30) not null
+name varchar(30) not null,
+message varchar(500) not null
 );
 
 create sequence msg_seq start with 1 increment by 1 nomaxvalue nocache;
