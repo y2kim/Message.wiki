@@ -1,8 +1,9 @@
 INDEX.JSP 
+[index.jsp , output.jsp 넘어가는 페이지 2개의 버튼이 있음]
 INPUT.JSP 
-[입력]
+[입력 후 index 페이지로 이동]
 OUTPUT.JSP  
-[출력]
+[출력 페이지와 뒤로가기 페이지 있음  출력은 한 페이지당 5개의 분량의 메세지 보여줌  ]
 -----------
 FRONTCONTROLLER.java
 -----------
